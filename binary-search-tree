@@ -1,0 +1,45 @@
+# Efsun💜✨
+
+# 🌳Binary Search Tree projesi
+
+**[7, 5, 1, 8, 3, 6, 0, 9, 4, 2]** dizisinin Binary-Search-Tree aşamalarını içerir.
+
+---
+
+### 🧐 Aşamalı Açıklama
+
+Binary Search Tree (BST) mantığına göre; eklenen her eleman **Root (Kök)** düğümden başlayarak karşılaştırılır.
+* Değer kökten **küçükse sola**,
+* Değer kökten **büyükse sağa** yerleştirilir.
+
+**Adım Adım Yerleştirme:**
+
+**Root 7'dir.** Ağacın en tepesine yerleşir.
+**5 Ekleniyor:** 7'den küçüktür -> 7'nin **Soluna** yerleşir.
+**1 Ekleniyor:** 7'den küçüktür (Sola git) -> 5'ten küçüktür -> 5'in **Soluna** yerleşir.
+
+**8 Ekleniyor:** 7'den büyüktür -> 7'nin **Sağına** yerleşir.
+
+**3 Ekleniyor:** 7'den küçük (Sola) -> 5'ten küçük (Sola) -> 1'den büyüktür -> 1'in **Sağına** yerleşir.
+**6 Ekleniyor:** 7'den küçük (Sola) -> 5'ten büyüktür -> 5'in **Sağına** yerleşir.
+**0 Ekleniyor:** 7'den küçük -> 5'ten küçük -> 1'den küçüktür -> 1'in **Soluna** yerleşir.
+
+**9 Ekleniyor:** 7'den büyük (Sağa) -> 8'den büyüktür -> 8'in **Sağına** yerleşir.
+**4 Ekleniyor:** 7'den küçük -> 5'ten küçük -> 1'den büyük -> 3'ten büyüktür -> 3'ün **Sağına** yerleşir.
+
+**2 Ekleniyor:** 7'den küçük -> 5'ten küçük -> 1'den büyük -> 3'ten küçüktür -> 3'ün **Soluna** yerleşir.
+
+---
+
+### 🎨 Ağacın son halinin görsel yapısı şöyledir:
+
+
+          7
+         / \
+        5   8
+       / \   \
+      1   6   9
+     / \
+    0   3
+       / \
+      2   4
